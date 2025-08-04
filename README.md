@@ -27,8 +27,8 @@ A modern, responsive government social support portal built with React 19, Mater
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd SocialSupport/frontend
+   git clone https://github.com/usamasarwar188/social-support-application-task.git
+   cd social-support-application-task
    ```
 
 2. **Install dependencies**
